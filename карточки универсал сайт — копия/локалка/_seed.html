@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"><title>seed</title></head>
+<body>
+<script>
+(function () {
+  var saved = JSON.parse(localStorage.getItem('nfc-card-site-v1') || '{}');
+  saved.content = saved.content || {};
+  saved.content.wifi = { enabled: true, ssid: 'Coffee_Guest', password: 'latte2026', connectUrl: '' };
+  localStorage.setItem('nfc-card-site-v1', JSON.stringify(saved));
+  location.replace('/index.html#/wifi');
+})();
+</script>
+</body>
+</html>
